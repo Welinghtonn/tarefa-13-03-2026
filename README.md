@@ -1,6 +1,6 @@
 # Gerenciador de Tarefas (ToDo List)
 
-Aplicação Spring Boot com Thymeleaf para gerenciamento de tarefas.
+Projeto simples feito com **Spring Boot** para gerenciar tarefas (criar, editar, excluir e marcar como concluída).
 
 ## Tecnologias
 
@@ -11,6 +11,12 @@ Aplicação Spring Boot com Thymeleaf para gerenciamento de tarefas.
 - Bean Validation (Jakarta Validation)
 
 ## Como Executar
+
+1. Clone o repositório:
+2. Entre na pasta do projeto:
+3. Execute a aplicação:
+4. Abra no navegador:
+5. http://localhost:8080/tarefas
 
 ### Pré-requisitos
 
